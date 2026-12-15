@@ -93,3 +93,17 @@ The analysis had the following limitations:
 - Some employee groups had relatively small populations, requiring caution when interpreting their absence rates.
 - Correlation findings indicate associations, not causation.
 - Some analytical thresholds and groupings were defined by the analyst and should be interpreted as exploratory indicators rather than established organisational standards.
+
+## Dashboard Preview
+
+### 1. Workforce Overview
+
+![Workforce Overview](images/Image%201.png)
+
+### 2. Age and Tenure
+
+![Age and Tenure](images/image%202.png)
+
+### 3. Absenteeism
+
+![Absenteeism](images/image%203.png)
