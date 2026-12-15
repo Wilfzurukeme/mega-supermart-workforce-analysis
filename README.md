@@ -98,12 +98,12 @@ The analysis had the following limitations:
 
 ### 1. Workforce Overview
 
-![Workforce Overview](images/Image%201.png)
+![Workforce Overview](image/Image%201.png)
 
 ### 2. Age and Tenure
 
-![Age and Tenure](images/image%202.png)
+![Age and Tenure](image/image%202.png)
 
 ### 3. Absenteeism
 
-![Absenteeism](images/image%203.png)
+![Absenteeism](image/image%203.png)
